@@ -84,7 +84,8 @@ document.addEventListener('click',function(ev){var a=ev.target.closest&&ev.targe
 <a class="btn" href="https://pay.kiwify.com.br/T9Y4Der">Quero começar por R$27</a>
 <p class="small">De <s>R$37</s> por <b>R$27</b>, pagamento único · Pix, cartão ou boleto<br>Acesso imediato · Garantia de 7 dias · <b>Bônus grátis: Kit SOS + Calendário do Advento</b></p>
 </div>
-<video src="img/vsl-desafio.mp4" poster="img/vsl-poster.webp" controls playsinline preload="metadata" onplay="if(!this.dataset.t){this.dataset.t=1;if(window.fbq)fbq('trackCustom','VSLPlay')}" style="width:100%;aspect-ratio:4/5;border-radius:28px;box-shadow:0 30px 60px rgba(52,40,74,.22);background:#FFF6E9"></video>
+<div class="vsl" style="position:relative"><video id="vsl" src="img/vsl-desafio.mp4" poster="img/vsl-poster.webp" autoplay muted playsinline preload="auto" style="width:100%;aspect-ratio:4/5;border-radius:28px;box-shadow:0 30px 60px rgba(52,40,74,.22);background:#FFF6E9;display:block"></video><button id="vslsom" type="button" style="position:absolute;left:50%;top:50%;transform:translate(-50%,-50%);border:0;border-radius:22px;padding:18px 26px;background:rgba(52,40,74,.88);color:#fff;font:700 18px/1.3 Poppins,system-ui,sans-serif;cursor:pointer;box-shadow:0 10px 30px rgba(0,0,0,.25)">🔊 Seu vídeo já começou<br><span style="font-weight:500;font-size:15px">Toque para ouvir</span></button></div>
+<script>(function(){var v=document.getElementById("vsl"),b=document.getElementById("vslsom");if(!v||!b)return;v.addEventListener("ended",function(){if(v.muted){v.currentTime=0;v.play()}});b.addEventListener("click",function(){v.muted=false;v.currentTime=0;v.controls=true;v.play();b.style.display="none";if(window.fbq)fbq("trackCustom","VSLPlay")});})();</script>
 </div></section>
 
 <section class="band coral"><div class="wrap">
